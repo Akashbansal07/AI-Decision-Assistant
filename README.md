@@ -6,6 +6,7 @@
 
 ## Table of Contents
 
+- [DemoVideo](#demovideo)
 - [Overview](#overview)
 - [Architecture](#architecture)
 - [Tech Stack](#tech-stack)
@@ -19,6 +20,15 @@
 - [Evaluation System](#evaluation-system)
 - [Observability & Logging](#observability--logging)
 - [Tradeoffs & Design Decisions](#tradeoffs--design-decisions)
+
+---
+
+## DemoVideo
+
+https://www.loom.com/share/94076d2689184e59bf79d0724e6008bf
+
+https://www.loom.com/share/658ab877aa384de4942aff631ac5e768
+
 
 ---
 
